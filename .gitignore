@@ -1,0 +1,10 @@
+# Python virtual environment
+venv/
+
+# Local data (database, temp files, etc.)
+data/
+
+# Python cache files
+__pycache__/
+*.pyc
+
