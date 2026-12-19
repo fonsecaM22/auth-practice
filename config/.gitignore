@@ -1,0 +1,11 @@
+# Environment files with secrets (API keys, DB passwords, etc.)
+.env
+*.env
+
+# Local config files (machine-specific)
+local_*.py
+*.local.json
+
+# Any backup or temporary config files
+*.bak
+*.tmp
